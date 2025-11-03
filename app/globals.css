@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 26, 26, 26;
+  --background-start-rgb: 249, 250, 251;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-effect {
+    @apply bg-glass backdrop-blur-md border border-glass-border;
+  }
+  
+  .glass-card {
+    @apply bg-white/75 backdrop-blur-md border border-white/20 shadow-glass;
+  }
+  
+  .glass-card-hover {
+    @apply hover:shadow-glass-hover hover:border-white/30 transition-all duration-300;
+  }
+}
+
+/* Spinning ring for any element with .spinning-ring */
+/* Decorative only: sits behind the input, never intercepts events */
+.spinning-ring { position: relative; isolation: isolate; }
+
+.spinning-ring::before {
+  content: "";
+  position: absolute;
+  inset: -2px;                  /* ring thickness */
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: -1;                  /* behind the input */
+  background: conic-gradient(from 0deg, #7437FF, #DDD7FE, #7C3AED, #7437FF);
+  padding: 2px;
+  /* Hollow ring via masking (keeps center clear) */
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: ring-spin 8s linear infinite;
+  opacity: 0.55;
+  filter: blur(0.2px); /* crisp edge without heavy blur */
+}
+
+/* Hover/focus-within: slightly brighter */
+.spinning-ring:hover::before,
+.spinning-ring:focus-within::before {
+  opacity: 0.75;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .spinning-ring::before { animation: none; }
+}
+
+/* Fallback glow for older browsers without conic-gradient */
+@supports not (background: conic-gradient(red, blue)) {
+  .spinning-ring::before {
+    background: none;
+    box-shadow: 0 0 0 2px rgba(116,55,255,0.35),
+                0 0 18px rgba(124,58,237,0.25);
+  }
+}
+
+@keyframes ring-spin { to { transform: rotate(360deg); } }
+

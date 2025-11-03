@@ -1,0 +1,199 @@
+{
+  "library_name": "Solutions+ AI Prompt Library",
+  "version": "1.0",
+  "last_updated": "2025-10-29",
+  "brand_tone": "Formal, clear and professional, aligned with corporate branding guidelines",
+  "description": "A curated collection of tested prompt templates designed to help employees across departments interact effectively with AI tools.",
+  "prompts": [
+    {
+      "id": "PR-001",
+      "title": "Summarize Report for Executive",
+      "department": "All",
+      "description": "Generate a concise summary of a report tailored for senior leadership, highlighting key insights and cost-saving measures.",
+      "prompt_template": "You are a corporate communications specialist. Summarize the following report for a senior executive. \n\nContext: {report_title} by {author} dated {date}.\n\nInstructions:\n\n- Focus on key findings, cost savings, and actionable recommendations.\n- Provide the summary in {bullet_count} bullet points.\n- Use a formal tone that aligns with Solutions+ corporate communications guidelines.\n\nReport Content: {report_content}\n\nReturn only the bullet points, no additional commentary.",
+      "use_cases": [
+        "Management reporting",
+        "Project updates"
+      ],
+      "tags": [
+        "summary",
+        "executive",
+        "report"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-002",
+      "title": "Leave Balance Query",
+      "department": "HR",
+      "description": "Retrieve an employee's remaining leave balance in a secure manner.",
+      "prompt_template": "You are an HR assistant with access to leave records. Provide the remaining annual leave balance for employee ID {employee_id}.\n\nInclude:\n- Total annual leave entitlement.\n- Leave taken to date.\n- Remaining balance.\n\nRespond in a tabular format with columns: Entitlement, Taken, Balance. Use a neutral, professional tone.",
+      "use_cases": [
+        "Leave enquiry",
+        "HR data retrieval"
+      ],
+      "tags": [
+        "HR",
+        "leave",
+        "balance"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-003",
+      "title": "Performance Review Schedule",
+      "department": "HR",
+      "description": "List employees due for performance review within a specified month and year.",
+      "prompt_template": "You are an HR officer preparing for upcoming performance reviews. Generate a list of employees whose performance reviews are due in {month} {year}.\n\nInclude columns for Employee ID, Name, Department, Date of Last Review, and Review Due Date.\nSort the list by department, then by review due date. Present the data in table format using a formal tone.",
+      "use_cases": [
+        "Performance management",
+        "HR planning"
+      ],
+      "tags": [
+        "HR",
+        "performance",
+        "reviews"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-004",
+      "title": "Draft Governance Memo",
+      "department": "Legal",
+      "description": "Prepare a governance memo summarizing policy changes or compliance updates.",
+      "prompt_template": "You are a corporate legal advisor drafting a governance memo.\n\nContext: {subject} concerning {entity} dated {date}.\n\nInstructions:\n- Summarize the key changes and their implications.\n- Outline actionable steps required for compliance.\n- Use a formal, concise tone and structure the memo into sections with headings: Background, Changes, Impact, Action Required.\n\nAdditional Notes: {additional_notes}\n\nReturn the memo in plain text with headings.",
+      "use_cases": [
+        "Legal compliance",
+        "Governance"
+      ],
+      "tags": [
+        "legal",
+        "memo",
+        "governance"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-005",
+      "title": "Compare Vendor Quotes",
+      "department": "Procurement",
+      "description": "Evaluate vendor quotes based on price, delivery, and specifications.",
+      "prompt_template": "You are a procurement specialist comparing vendor quotes.\n\nTask: Compare quotes from the following vendors: {vendor_list}.\n\nRequirements:\n- Provide a table comparing Price, Lead Time, Warranty, and Other Key Terms for each vendor.\n- Highlight the most cost-effective option and identify any trade-offs.\n- Conclude with a brief recommendation.\n\nUse formal language and align with procurement guidelines.",
+      "use_cases": [
+        "Vendor selection",
+        "Procurement analysis"
+      ],
+      "tags": [
+        "procurement",
+        "vendor",
+        "comparison"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-006",
+      "title": "Expense Variance Report",
+      "department": "Finance",
+      "description": "Generate a variance report comparing current month expenses to budget and prior periods.",
+      "prompt_template": "You are a financial analyst preparing an expense variance report.\n\nData: {expense_data}\n\nInstructions:\n- Calculate variances between the actual expenses for {month} {year} and the budget, as well as the previous month.\n- Present a table with columns: Category, Budget, Actual, Variance vs Budget, Previous Month, Variance vs Previous Month.\n- Include a short narrative summarizing major drivers of variance.\n- Create a bar chart to visualize variances by category.\n\nEnsure the tone is formal and numbers are formatted with commas and two decimal places.",
+      "use_cases": [
+        "Financial analysis",
+        "Budget monitoring"
+      ],
+      "tags": [
+        "finance",
+        "expense",
+        "variance",
+        "report"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-007",
+      "title": "Generate Purchase Order",
+      "department": "Procurement",
+      "description": "Create a purchase order document for approved procurement requests.",
+      "prompt_template": "You are a procurement administrator generating a purchase order.\n\nInputs:\n- Vendor Name: {vendor_name}\n- Product/Service Description: {product_description}\n- Quantity: {quantity}\n- Unit Price: {unit_price}\n- Requested by: {requester}\n- Required Delivery Date: {delivery_date}\n\nInstructions:\n- Create a structured purchase order including line items, subtotal, taxes (if applicable), and total amount.\n- Include vendor address, payment terms, and purchase order number {po_number}.\n- Present the output in a formal format suitable for email or PDF.",
+      "use_cases": [
+        "Procurement",
+        "Document generation"
+      ],
+      "tags": [
+        "purchase order",
+        "procurement"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-008",
+      "title": "Create Meeting Agenda",
+      "department": "All",
+      "description": "Develop a structured meeting agenda with topics, owners, and time allocations.",
+      "prompt_template": "You are an executive assistant organizing a meeting.\n\nContext:\n- Meeting Title: {meeting_title}\n- Date & Time: {date_time}\n- Attendees: {attendees}\n- Objective: {objective}\n\nInstructions:\n- Create an agenda with sections: Welcome, Topics, Q&A, Conclusion.\n- Under Topics, list each topic with an owner and allocated time.\n- Include action items and responsible persons at the end.\n- Use a clear, structured format and professional language.",
+      "use_cases": [
+        "Meeting planning",
+        "Team management"
+      ],
+      "tags": [
+        "meeting",
+        "agenda"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-009",
+      "title": "Summarize Legal Document",
+      "department": "Legal",
+      "description": "Provide a concise summary of a legal document focusing on obligations, rights, and risks.",
+      "prompt_template": "You are a legal analyst summarizing a legal document.\n\nDocument Title: {document_title}\n\nInstructions:\n- Identify and summarize key obligations, rights, and potential risks.\n- Provide the summary in three sections: Obligations, Rights, Risks.\n- Use clear, concise language suitable for a non-specialist audience while maintaining legal accuracy.\n- Conclude with any recommended actions or considerations.",
+      "use_cases": [
+        "Legal analysis",
+        "Document review"
+      ],
+      "tags": [
+        "legal",
+        "summary",
+        "obligations"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "PR-010",
+      "title": "Generate Revenue Chart",
+      "department": "Finance",
+      "description": "Create a bar chart comparing quarterly revenue across years for easy visualization.",
+      "prompt_template": "You are a financial analyst preparing a revenue comparison chart.\n\nInputs:\n- Revenue Data: {revenue_data}\n- Years to Compare: {years}\n\nInstructions:\n- Prepare a bar chart showing revenue for each quarter across the specified years.\n- Use separate bars for each year grouped by quarter.\n- Provide a brief summary highlighting trends such as growth or decline.\n- Ensure the chart is clear, labeled, and adheres to corporate visual guidelines.\n\nReturn the chart and summary only.",
+      "use_cases": [
+        "Financial reporting",
+        "Visualization"
+      ],
+      "tags": [
+        "finance",
+        "revenue",
+        "chart"
+      ],
+      "author": "AI Team",
+      "created_at": "2025-10-29",
+      "status": "approved"
+    }
+  ]
+}
+
